@@ -348,24 +348,43 @@ function renderLanding() {
       </header>
 
       <main class="main">
-        <section class="hero">
-          <div class="hero-panel reveal">
-            <p class="eyebrow">İnsan Yararına Teknolojiler · Sağlık ve İlk Yardım</p>
-            <h1>Bilinci kapalı bir hastanın geçmişini, saniyeler içinde doğru ellere ulaştırır.</h1>
+        <section class="hero hero-exhibit">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Tri Tech · Sağlıkta insan odaklı teknoloji</p>
+            <h1>Acil anda,<br /><span>hayat kurtaran</span><br />bilgi elinizde.</h1>
             <p class="lead">
-              Pilsiz, şarjsız bir bileklik üzerindeki güvenli QR kod; kan grubu, alerji ve kronik hastalık gibi bilgileri — hastanın izin verdiği ölçüde — ilk yardım ekiplerine anında gösterir.
+              LifeBand, QR kodlu bileklikle kişinin önemli sağlık bilgilerini ihtiyaç anında erişilebilir kılar. Hangi bilginin kimlere açılacağına kullanıcı karar verir.
             </p>
             <div class="hero-actions">
-              <a class="button" href="#surec">QR nasıl çalışır?</a>
-              <a class="button secondary" href="#roller">Rolleri gör</a>
+              <a class="button hero-primary" href="#surec">Nasıl çalışıyor? <span aria-hidden="true">↗</span></a>
+              <a class="hero-text-link" href="#cozum">Projeyi keşfet <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-proof" aria-label="LifeBand özellikleri">
+              <span><b>01</b> Pilsiz tasarım</span>
+              <span><b>02</b> QR ile hızlı erişim</span>
+              <span><b>03</b> Kullanıcı kontrollü</span>
             </div>
           </div>
 
-          <aside class="card band-showcase reveal reveal-delay-1" aria-label="LifeBand akıllı bileklik görseli">
+          <aside class="band-stage reveal reveal-delay-1" aria-label="LifeBand QR kodlu bileklik">
+            <div class="stage-orbit orbit-one" aria-hidden="true"></div>
+            <div class="stage-orbit orbit-two" aria-hidden="true"></div>
+            <div class="stage-index" aria-hidden="true">L<span>B</span> / 01</div>
+            <div class="stage-caption"><span class="status-pulse"></span> BİLGİYE GİDEN GÜVENLİ YOL</div>
             <div class="band-glow" aria-hidden="true"></div>
-            <img class="band-float" src="/images/wristband-qr.png" alt="QR kodlu akıllı bileklik" />
+            <img class="band-float" src="/images/wristband-qr.png" alt="Üzerinde QR kod bulunan siyah LifeBand bilekliği" />
+            <div class="band-callout callout-top"><span class="callout-icon">⌁</span><span><strong>Pilsiz. Şarjsız.</strong><small>Her an yanında.</small></span></div>
+            <div class="band-callout callout-bottom"><span class="callout-icon callout-qr">▦</span><span><strong>Tek QR kod</strong><small>İhtiyaç anında tara.</small></span></div>
+            <div class="stage-foot"><span>LifeBand</span><span>ACİL SAĞLIK QR SİSTEMİ</span></div>
           </aside>
         </section>
+
+        <div class="hero-ribbon" aria-label="Proje özeti">
+          <span>GÜVENLİ ERİŞİM</span><i aria-hidden="true">✳</i>
+          <span>ANLAMLI BİLGİ</span><i aria-hidden="true">✳</i>
+          <span>DOĞRU ZAMANDA</span><i aria-hidden="true">✳</i>
+          <span>HAYAT İÇİN TASARLANDI</span>
+        </div>
 
         <section class="section" id="problem">
           <div class="reveal">
